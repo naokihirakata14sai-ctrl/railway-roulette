@@ -1,0 +1,55 @@
+html {
+  height: 100%;
+  background: 50% 50% no-repeat
+    url('data:image/svg+xml,<svg viewBox="-20 -5 60 40" width="140" xmlns="http://www.w3.org/2000/svg" opacity="0.2"><path d="M1 8l11-7 11 7v8l-11 7-11-7zm0 0l11 8 11-8m0 8L12 8 1 16M12 1v7m0 8v7" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="2"/><text x="-12" y="32" font-size="5" font-family="monospace" fill="currentColor">Built on CodePen</text></svg>');
+}
+
+    body {
+      font-family: sans-serif;
+      text-align: center;
+      padding: 40px 15px;
+      background: #f1f5f9;
+    }
+
+    h1 {
+      color: #1e3a5f;
+    }
+
+    .result {
+      background: white;
+      border-radius: 12px;
+      padding: 30px 15px;
+      margin: 30px auto;
+      max-width: 450px;
+      box-shadow: 0 3px 10px #0002;
+    }
+
+    #company {
+      color: #64748b;
+      font-size: 18px;
+    }
+
+    #route {
+      font-size: 30px;
+      font-weight: bold;
+      margin-top: 12px;
+    }
+
+    button {
+      background: #2563eb;
+      color: white;
+      border: none;
+      border-radius: 10px;
+      padding: 16px 35px;
+      font-size: 20px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background: #1d4ed8;
+    }
+
+    #count {
+      color: #64748b;
+      margin-top: 20px;
+    }
